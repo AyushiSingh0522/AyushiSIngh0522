@@ -3,7 +3,7 @@
 
 I'm interested in **bioinformatics and AI**, with a focus on **turning raw biological data into insight** using clean, tested and reproducible code.
 
-- **[DNA Sequence Analyzer](https://github.com/YOUR_USERNAME/dna-analyzer)** · Python command-line tool that parses FASTA files, computes GC content, finds ORFs across all 6 reading frames, searches motifs (overlapping matches) and plots sliding-window GC content; 10 pytest tests, outputs cross-validated against Biopython
+- **[DNA Sequence Analyzer](https://github.com/AyushiSingh0522/dna-analyzer)** · Python command-line tool that parses FASTA files, computes GC content, finds ORFs across all 6 reading frames, searches motifs (overlapping matches) and plots sliding-window GC content; 10 pytest tests, outputs cross-validated against Biopython
 - **Bio AI Intelligence Agent** · *(in progress)* AI agent for bioinformatics, exploring how language models can assist with sequence analysis and biological research workflows
 
 **Currently building** a Bio AI Intelligence Agent, and learning more about sequence analysis, alignment algorithms and machine learning for biology.
